@@ -1,0 +1,5 @@
+[
+ {"id":"hello-hi","kind":"translation","source":"en","target":"hi","text":"Hello world","expected":"नमस्ते दुनिया"},
+ {"id":"hello-es","kind":"translation","source":"en","target":"es","text":"Hello world","expected":"Hola mundo"},
+ {"id":"hello-fr","kind":"translation","source":"en","target":"fr","text":"Hello world","expected":"Bonjour le monde"}
+]
